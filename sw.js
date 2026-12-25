@@ -1,7 +1,7 @@
 // Cache-first hashed assets; network-first HTML so a deploy is picked up.
 // Never fall back to index.html for missing JS/CSS (that used to break 3D after an update).
-const CACHE = 'palace-v35';
-const ASSETS = ["./assets/pdf.worker.min-yatZIOMy.mjs","./assets/index-DPyUTgkV.css","./assets/index-nq3XVG6d.js","./assets/view3d-DSBX9zkf.js","./assets/maker3d-BK4Ds6pP.js","./assets/xr-CDeie0Nz.js","./assets/three.module-D75_5vmP.js","./assets/pdf-BnPRJEQ6.js","./assets/pdf.worker.min-DgRcL-GR.js","./assets/index-CvSeWqE7.js","./assets/post-Dq6wCS-A.js","./index.html"]; // filled at build time (vite.config.ts)
+const CACHE = 'palace-v36';
+const ASSETS = ["./assets/pdf.worker.min-yatZIOMy.mjs","./assets/index-CMVMZUdB.css","./assets/index-CRgucEbi.js","./assets/view3d-TksZR79Z.js","./assets/maker3d-Dz-k244i.js","./assets/xr-C6UBiQ45.js","./assets/three.module-CUarRKap.js","./assets/pdf-BnPRJEQ6.js","./assets/pdf.worker.min-DgRcL-GR.js","./assets/index-CvSeWqE7.js","./assets/post-BVm8k12w.js","./index.html"]; // filled at build time (vite.config.ts)
 
 function isNavigation(req) {
   if (req.mode === 'navigate' || req.destination === 'document') return true;
